@@ -1,0 +1,58 @@
+/* 要求1：设置页面背景壁纸 */
+body {
+  background-image: url("http://www.cs.cityu.edu.hk/~kclee/bcg_063.gif");
+}
+
+#content {
+  width: 80%;
+  margin: 0 auto;
+  dispaly: block;
+
+/* 要求2：为content添加5px边框，区分颜色 */
+  border-width: 5px;
+  border-style: solid;
+
+  border-top-color: lightgray;
+  border-left-color: lightgray;
+  border-bottom-color: gray;
+  border-right-color: gray;
+
+/* 要求3：设置content内边距，文字与边框分隔 */
+  padding: 10px 30px;
+
+
+}
+
+h3 {
+  /* 要求4：标题样式（蓝色、大写、下划线） */
+  color: blue;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+/* 要求5：小标题样式（加粗、小型大写字母） */
+p {
+  font-weight: bold;
+  font-variant: small-caps; 
+}
+
+/* 要求6：超链接样式（back.gif背景、无下划线） */
+a {
+  background-image: url("back.gif");
+  text-decoration: none;
+}
+
+/* 要求7：最后一行note样式（70%灰、80%字号、斜体、居中） */
+.note {
+  color: gray;
+  opacity: 0.7;
+ 
+  font-size: 80%;
+  
+  font-style: italic;
+  
+  text-align: center;
+}
+
+
+
